@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:100D0F,42:2B181C,76:6E3039,100:C77B7E&height=260&section=header&text=MATHEWS%20V%20MANOJ&fontSize=46&fontColor=FFF8F5&animation=fadeIn&fontAlignY=38&desc=ELECTRONICS%20%7C%20INTELLIGENCE%20%7C%20REAL-WORLD%20SYSTEMS&descAlignY=60&descSize=15" width="100%" alt="Animated crimson glass-inspired portfolio header">
+<img src="./assets/scifi-hero.svg" width="100%" alt="Cinematic animated crimson glass engineering portfolio banner">
 
 <br>
 
@@ -16,15 +16,21 @@
 <br><br>
 
 <a href="https://mathewvadakel.netlify.app"><img src="https://img.shields.io/badge/PORTFOLIO-302326?style=for-the-badge&logo=vercel&logoColor=E8C9B8" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/mathews-v-manoj"><img src="https://img.shields.io/badge/LINKEDIN-29352F?style=for-the-badge&logo=linkedin&logoColor=E3C68B" alt="LinkedIn"></a>
-<a href="mailto:24ec357@mgits.ac.in"><img src="https://img.shields.io/badge/CONTACT-29352F?style=for-the-badge&logo=gmail&logoColor=E3C68B" alt="Email"></a>
+<a href="https://www.linkedin.com/in/mathews-v-manoj"><img src="https://img.shields.io/badge/LINKEDIN-302326?style=for-the-badge&logo=linkedin&logoColor=E8C9B8" alt="LinkedIn"></a>
+<a href="mailto:24ec357@mgits.ac.in"><img src="https://img.shields.io/badge/CONTACT-302326?style=for-the-badge&logo=gmail&logoColor=E8C9B8" alt="Email"></a>
 <a href="https://github.com/MathewsV-Manoj"><img src="https://komarev.com/ghpvc/?username=MathewsV-Manoj&style=for-the-badge&color=7D3B45&label=PROFILE+VISITORS" alt="Profile visitor count"></a>
 
 </div>
 
 <br>
 
-<div align="center">\n\n### I design systems where hardware meets intelligence\n\n*From antennas and FPGA logic to resilient navigation and compact AI.*\n\n</div>
+<div align="center">
+
+### I design systems where hardware meets intelligence
+
+*From antennas and FPGA logic to resilient navigation and compact AI.*
+
+</div>
 
 I’m **Mathews V Manoj**, an Electronics and Communication Engineering student, researcher, and builder based in Kerala, India. My work spans RF and antenna design, embedded systems, digital hardware, and applied machine learning. I enjoy taking a problem from first principles through simulation and prototyping to a reproducible, working system.
 
@@ -36,7 +42,7 @@ I’m **Mathews V Manoj**, an Electronics and Communication Engineering student,
 
 </div>
 
----
+<div align="center"><img src="./assets/signal-trace.svg" width="100%" alt="Animated crimson signal divider"></div>
 
 ## 01 · About
 
@@ -52,7 +58,7 @@ My broader interests include defense technology, resilient navigation, intellige
 - **Make systems useful:** connect algorithms to hardware, people, and operating constraints.
 - **Keep learning across layers:** from electromagnetic fields and logic gates to data and product design.
 
----
+<div align="center"><img src="./assets/signal-trace.svg" width="100%" alt="Animated crimson signal divider"></div>
 
 ## 02 · Featured work
 
@@ -72,7 +78,7 @@ A research project exploring whether CST-simulated embedded element patterns can
 [View the project and reproducibility details →](https://github.com/MathewsV-Manoj/ISPA-antispoofing-project)  
 *Submitted to ISpA, India International Space Conclave 2026.*
 
----
+<div align="center"><img src="./assets/signal-trace.svg" width="100%" alt="Animated crimson signal divider"></div>
 
 ### 📡 Broadband blade monopole — airborne electronic warfare
 
@@ -83,7 +89,7 @@ Designed and simulated a broadband blade monopole spanning **20 MHz to 2.5 GHz**
 - Explored Wu-King resistive loading and benchmarked against Chu and Bode-Fano gain-bandwidth limits.
 - Completed during an antenna research internship at **NIT Calicut**.
 
----
+<div align="center"><img src="./assets/signal-trace.svg" width="100%" alt="Animated crimson signal divider"></div>
 
 ### 🧠 RestorationNet — semiconductor image restoration
 
@@ -100,7 +106,7 @@ A key finding: noisy pixels outside the nominal `[0, 1]` range can contain usefu
 
 [Explore the code and results →](https://github.com/MathewsV-Manoj/kla-restoration)
 
----
+<div align="center"><img src="./assets/signal-trace.svg" width="100%" alt="Animated crimson signal divider"></div>
 
 ### ⚙️ Embedded systems, FPGA & IoT
 
@@ -114,13 +120,13 @@ I build across firmware, digital logic, sensors, and physical prototypes:
 
 **Platforms:** ZedBoard · Basys 3 · Zynq-7000 · ESP32 · Arduino · Raspberry Pi
 
----
+<div align="center"><img src="./assets/signal-trace.svg" width="100%" alt="Animated crimson signal divider"></div>
 
 ### 🎯 Focuno — focus coaching
 
 I founded **Focuno**, an AI-powered productivity platform designed to help people maintain deep concentration through intelligent nudges and attention-management strategies. I manage the product end to end: user research, feature design, and technical development.
 
----
+<div align="center"><img src="./assets/signal-trace.svg" width="100%" alt="Animated crimson signal divider"></div>
 
 ## 03 · Research & experience
 
@@ -137,7 +143,7 @@ Leading product development for an AI-powered focus coaching platform, from user
 **“Simulation-Based Embedded-Pattern Calibration for Array-Aided GNSS Spoofing Detection: A NavIC L5 Study.”**  
 [Read the preprint →](https://doi.org/10.31224/8489)
 
----
+<div align="center"><img src="./assets/signal-trace.svg" width="100%" alt="Animated crimson signal divider"></div>
 
 ## 04 · Skills & tools
 
@@ -156,7 +162,7 @@ Leading product development for an AI-powered focus coaching platform, from user
 | **Data & ML** | NumPy · Pandas · CNNs · image restoration · ML fundamentals |
 | **Core engineering** | Digital circuits · hardware/software integration · wireless systems |
 
----
+<div align="center"><img src="./assets/signal-trace.svg" width="100%" alt="Animated crimson signal divider"></div>
 
 ## 05 · Education & recognition
 
@@ -179,22 +185,22 @@ NPTEL Elite: **Robotics** · **Microsensors and Nanosensors** · **Machine Learn
 NIELIT: **Python Programming** · **Embedded Systems**  
 Intel: **Introduction to Semiconductors**
 
----
+<div align="center"><img src="./assets/signal-trace.svg" width="100%" alt="Animated crimson signal divider"></div>
 
 ## 06 · GitHub activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=MathewsV-Manoj&show_icons=true&hide_border=true&bg_color=171214&title_color=E8C9B8&text_color=F0E9E6&icon_color=C77B7E&ring_color=C77B7E" height="170" alt="GitHub profile statistics">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MathewsV-Manoj&layout=compact&hide_border=true&bg_color=171214&title_color=E8C9B8&text_color=F0E9E6" height="170" alt="Most used programming languages">
+<img src="https://github-readme-stats.vercel.app/api?username=MathewsV-Manoj&show_icons=true&hide_border=true&bg_color=100D10&title_color=E8C9B8&text_color=F0E9E6&icon_color=C77B7E&ring_color=C77B7E" height="170" alt="GitHub profile statistics">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MathewsV-Manoj&layout=compact&hide_border=true&bg_color=100D10&title_color=E8C9B8&text_color=F0E9E6" height="170" alt="Most used programming languages">
 
 <br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MathewsV-Manoj&bg_color=171214&color=F0E9E6&line=C77B7E&point=E8C9B8&area=true&hide_border=true" width="95%" alt="Animated contribution activity graph">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MathewsV-Manoj&bg_color=100D10&color=F0E9E6&line=C77B7E&point=E8C9B8&area=true&hide_border=true" width="95%" alt="Animated contribution activity graph">
 
 </div>
 
----
+<div align="center"><img src="./assets/signal-trace.svg" width="100%" alt="Animated crimson signal divider"></div>
 
 ## 07 · Let’s connect
 
@@ -202,13 +208,13 @@ I’m always glad to connect with people working on **embedded intelligence, RF 
 
 <div align="center">
 
-<a href="https://mathewvadakel.netlify.app"><img src="https://img.shields.io/badge/Explore%20my%20portfolio-29352F?style=for-the-badge&logo=vercel&logoColor=E3C68B" alt="Explore portfolio"></a>
-<a href="https://www.linkedin.com/in/mathews-v-manoj"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-29352F?style=for-the-badge&logo=linkedin&logoColor=E3C68B" alt="Connect on LinkedIn"></a>
-<a href="mailto:24ec357@mgits.ac.in"><img src="https://img.shields.io/badge/Email%20me-29352F?style=for-the-badge&logo=gmail&logoColor=E3C68B" alt="Email"></a>
+<a href="https://mathewvadakel.netlify.app"><img src="https://img.shields.io/badge/Explore%20my%20portfolio-302326?style=for-the-badge&logo=vercel&logoColor=E8C9B8" alt="Explore portfolio"></a>
+<a href="https://www.linkedin.com/in/mathews-v-manoj"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-302326?style=for-the-badge&logo=linkedin&logoColor=E8C9B8" alt="Connect on LinkedIn"></a>
+<a href="mailto:24ec357@mgits.ac.in"><img src="https://img.shields.io/badge/Email%20me-302326?style=for-the-badge&logo=gmail&logoColor=E8C9B8" alt="Email"></a>
 
 <br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C77B7E,50:572B32,100:100D0F&height=150&section=footer&animation=fadeIn" width="100%" alt="Animated crimson footer">
+<img src="./assets/signal-trace.svg" width="100%" alt="Animated crimson signal footer">
 
 <sub>KERALA, INDIA · ENGINEER WITH CURIOSITY · BUILD WITH PURPOSE</sub>
 
