@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="36" viewBox="0 0 1200 36" fill="none" role="img" aria-label="Animated red signal divider">
+<defs><linearGradient id="trace" x1="0" x2="1"><stop stop-color="#54252E" stop-opacity="0"/><stop offset=".3" stop-color="#8E3C49" stop-opacity=".5"/><stop offset=".5" stop-color="#F1B1AA"/><stop offset=".7" stop-color="#8E3C49" stop-opacity=".5"/><stop offset="1" stop-color="#54252E" stop-opacity="0"/></linearGradient><filter id="soft"><feGaussianBlur stdDeviation="4"/></filter></defs>
+<path d="M0 18H1200" stroke="#9A4651" stroke-opacity=".2"/>
+<path d="M0 18H1200" stroke="url(#trace)" stroke-width="2" stroke-dasharray="95 1105" stroke-linecap="round"><animate attributeName="stroke-dashoffset" values="1200;0" dur="5.5s" repeatCount="indefinite"/></path>
+<path d="M0 18H1200" stroke="#E8878E" stroke-width="6" stroke-opacity=".45" stroke-dasharray="42 1158" filter="url(#soft)"><animate attributeName="stroke-dashoffset" values="1200;0" dur="5.5s" repeatCount="indefinite"/></path>
+<circle cx="600" cy="18" r="4" fill="#F5D1CB"><animate attributeName="r" values="2.5;5;2.5" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;1;.5" dur="2s" repeatCount="indefinite"/></circle>
+</svg>
