@@ -5,26 +5,26 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171A1C,45:29352F,100:9AB58D&height=260&section=header&text=MATHEWS%20V%20MANOJ&fontSize=46&fontColor:F5F2EA&animation=fadeIn&fontAlignY=38&desc=ELECTRONICS%20%7C%20INTELLIGENCE%20%7C%20REAL-WORLD%20SYSTEMS&descAlignY=60&descSize=15" width="100%" alt="Animated graphite and sage portfolio header">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:100D0F,42:2B181C,76:6E3039,100:C77B7E&height=260&section=header&text=MATHEWS%20V%20MANOJ&fontSize=46&fontColor:FFF8F5&animation=fadeIn&fontAlignY=38&desc=ELECTRONICS%20%7C%20INTELLIGENCE%20%7C%20REAL-WORLD%20SYSTEMS&descAlignY=60&descSize=15" width="100%" alt="Animated crimson glass-inspired portfolio header">
 
 <br>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=B8C99A&center=true&vCenter=true&width=820&lines=ECE+Undergraduate+%7C+MITS+%7C+CGPA+9.28%2F10;Embedded+Systems+%E2%80%A2+FPGA+%E2%80%A2+RF+Engineering;Building+resilient+navigation+and+intelligent+systems;Founder+%40+Focuno+%7C+e-Yantra+Regional+Finalist" alt="Animated rotating introduction">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=E7B7B7&center=true&vCenter=true&width=820&lines=ECE+Undergraduate+%7C+MITS+%7C+CGPA+9.28%2F10;Embedded+Systems+%E2%80%A2+FPGA+%E2%80%A2+RF+Engineering;Building+resilient+navigation+and+intelligent+systems;Founder+%40+Focuno+%7C+e-Yantra+Regional+Finalist" alt="Animated rotating introduction">
 </a>
 
 <br><br>
 
-<a href="https://mathewvadakel.netlify.app"><img src="https://img.shields.io/badge/PORTFOLIO-29352F?style=for-the-badge&logo=vercel&logoColor=E3C68B" alt="Portfolio"></a>
+<a href="https://mathewvadakel.netlify.app"><img src="https://img.shields.io/badge/PORTFOLIO-302326?style=for-the-badge&logo=vercel&logoColor=E8C9B8" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/mathews-v-manoj"><img src="https://img.shields.io/badge/LINKEDIN-29352F?style=for-the-badge&logo=linkedin&logoColor=E3C68B" alt="LinkedIn"></a>
 <a href="mailto:24ec357@mgits.ac.in"><img src="https://img.shields.io/badge/CONTACT-29352F?style=for-the-badge&logo=gmail&logoColor=E3C68B" alt="Email"></a>
-<a href="https://github.com/MathewsV-Manoj"><img src="https://komarev.com/ghpvc/?username=MathewsV-Manoj&style=for-the-badge&color=6D8067&label=PROFILE+VISITORS" alt="Profile visitor count"></a>
+<a href="https://github.com/MathewsV-Manoj"><img src="https://komarev.com/ghpvc/?username=MathewsV-Manoj&style=for-the-badge&color=7D3B45&label=PROFILE+VISITORS" alt="Profile visitor count"></a>
 
 </div>
 
 <br>
 
-> **I design systems where hardware meets intelligence** — from antennas and FPGA logic to resilient navigation and compact AI.
+<div align="center">\n\n### I design systems where hardware meets intelligence\n\n*From antennas and FPGA logic to resilient navigation and compact AI.*\n\n</div>
 
 I’m **Mathews V Manoj**, an Electronics and Communication Engineering student, researcher, and builder based in Kerala, India. My work spans RF and antenna design, embedded systems, digital hardware, and applied machine learning. I enjoy taking a problem from first principles through simulation and prototyping to a reproducible, working system.
 
@@ -185,12 +185,12 @@ Intel: **Introduction to Semiconductors**
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=MathewsV-Manoj&show_icons=true&hide_border=true&bg_color=171A1C&title_color=E3C68B&text_color=E8E6DF&icon_color=9AB58D&ring_color=9AB58D" height="170" alt="GitHub profile statistics">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MathewsV-Manoj&layout=compact&hide_border=true&bg_color=171A1C&title_color=E3C68B&text_color=E8E6DF" height="170" alt="Most used programming languages">
+<img src="https://github-readme-stats.vercel.app/api?username=MathewsV-Manoj&show_icons=true&hide_border=true&bg_color=171214&title_color=E8C9B8&text_color=F0E9E6&icon_color=C77B7E&ring_color=C77B7E" height="170" alt="GitHub profile statistics">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MathewsV-Manoj&layout=compact&hide_border=true&bg_color=171214&title_color=E8C9B8&text_color=F0E9E6" height="170" alt="Most used programming languages">
 
 <br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MathewsV-Manoj&bg_color=171A1C&color=E8E6DF&line=9AB58D&point=E3C68B&area=true&hide_border=true" width="95%" alt="Animated contribution activity graph">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MathewsV-Manoj&bg_color=171214&color=F0E9E6&line=C77B7E&point=E8C9B8&area=true&hide_border=true" width="95%" alt="Animated contribution activity graph">
 
 </div>
 
@@ -208,7 +208,7 @@ I’m always glad to connect with people working on **embedded intelligence, RF 
 
 <br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9AB58D,55:29352F,100:171A1C&height=150&section=footer&animation=fadeIn" width="100%" alt="Animated sage and graphite footer">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C77B7E,50:572B32,100:100D0F&height=150&section=footer&animation=fadeIn" width="100%" alt="Animated crimson footer">
 
 <sub>KERALA, INDIA · ENGINEER WITH CURIOSITY · BUILD WITH PURPOSE</sub>
 
