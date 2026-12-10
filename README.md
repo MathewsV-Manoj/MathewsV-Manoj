@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:100D0F,42:2B181C,76:6E3039,100:C77B7E&height=260&section=header&text=MATHEWS%20V%20MANOJ&fontSize=46&fontColor:FFF8F5&animation=fadeIn&fontAlignY=38&desc=ELECTRONICS%20%7C%20INTELLIGENCE%20%7C%20REAL-WORLD%20SYSTEMS&descAlignY=60&descSize=15" width="100%" alt="Animated crimson glass-inspired portfolio header">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:100D0F,42:2B181C,76:6E3039,100:C77B7E&height=260&section=header&text=MATHEWS%20V%20MANOJ&fontSize=46&fontColor=FFF8F5&animation=fadeIn&fontAlignY=38&desc=ELECTRONICS%20%7C%20INTELLIGENCE%20%7C%20REAL-WORLD%20SYSTEMS&descAlignY=60&descSize=15" width="100%" alt="Animated crimson glass-inspired portfolio header">
 
 <br>
 
