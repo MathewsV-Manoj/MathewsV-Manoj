@@ -1,114 +1,215 @@
 <!--
-  Profile README for Mathews V Manoj
-  Animated elements use public SVG endpoints; GitHub renders these as images.
+  Mathews V Manoj — GitHub profile portfolio
+  Animated SVGs are decorative and load from public image endpoints.
 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B1A,45:101B3D,100:00E5FF&height=210&section=header&text=MATHEWS%20V%20MANOJ&fontSize=40&fontColor=EAFBFF&animation=fadeIn&fontAlignY=38&desc=ENGINEERING%20SIGNALS%20INTO%20REAL-WORLD%20SYSTEMS&descAlignY=60&descSize=14" width="100%" alt="Animated sci-fi blue profile header">
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=850&color=00E5FF&center=true&vCenter=true&width=760&lines=ECE+Undergraduate+%7C+MITS+%7C+CGPA+9.28%2F10;Embedded+Systems+%C2%B7+FPGA+%C2%B7+RF+%26+Antenna+Design;Building+defensive+navigation+and+AI+systems;Founder+%40+Focuno+%7C+e-Yantra+Regional+Finalist" alt="Animated introduction">
-</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171A1C,45:29352F,100:9AB58D&height=260&section=header&text=MATHEWS%20V%20MANOJ&fontSize=46&fontColor:F5F2EA&animation=fadeIn&fontAlignY=38&desc=ELECTRONICS%20%7C%20INTELLIGENCE%20%7C%20REAL-WORLD%20SYSTEMS&descAlignY=60&descSize=15" width="100%" alt="Animated graphite and sage portfolio header">
 
 <br>
 
-<a href="https://mathewvadakel.netlify.app"><img src="https://img.shields.io/badge/PORTFOLIO-00E5FF?style=for-the-badge&logo=vercel&logoColor=07101B" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/mathews-v-manoj"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:24ec357@mgits.ac.in"><img src="https://img.shields.io/badge/CONTACT-101B3D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=B8C99A&center=true&vCenter=true&width=820&lines=ECE+Undergraduate+%7C+MITS+%7C+CGPA+9.28%2F10;Embedded+Systems+%E2%80%A2+FPGA+%E2%80%A2+RF+Engineering;Building+resilient+navigation+and+intelligent+systems;Founder+%40+Focuno+%7C+e-Yantra+Regional+Finalist" alt="Animated rotating introduction">
+</a>
+
+<br><br>
+
+<a href="https://mathewvadakel.netlify.app"><img src="https://img.shields.io/badge/PORTFOLIO-29352F?style=for-the-badge&logo=vercel&logoColor=E3C68B" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/mathews-v-manoj"><img src="https://img.shields.io/badge/LINKEDIN-29352F?style=for-the-badge&logo=linkedin&logoColor=E3C68B" alt="LinkedIn"></a>
+<a href="mailto:24ec357@mgits.ac.in"><img src="https://img.shields.io/badge/CONTACT-29352F?style=for-the-badge&logo=gmail&logoColor=E3C68B" alt="Email"></a>
+<a href="https://github.com/MathewsV-Manoj"><img src="https://komarev.com/ghpvc/?username=MathewsV-Manoj&style=for-the-badge&color=6D8067&label=PROFILE+VISITORS" alt="Profile visitor count"></a>
+
+</div>
+
+<br>
+
+> **I design systems where hardware meets intelligence** — from antennas and FPGA logic to resilient navigation and compact AI.
+
+I’m **Mathews V Manoj**, an Electronics and Communication Engineering student, researcher, and builder based in Kerala, India. My work spans RF and antenna design, embedded systems, digital hardware, and applied machine learning. I enjoy taking a problem from first principles through simulation and prototyping to a reproducible, working system.
+
+<div align="center">
+
+| **9.28 / 10** | **20 MHz–2.5 GHz** | **0.96M parameters** | **2028** |
+|:---:|:---:|:---:|:---:|
+| Engineering CGPA | Antenna research span | RestorationNet model | Expected graduation |
 
 </div>
 
 ---
 
-## <img src="https://img.shields.io/badge/%2F%2F%20PROFILE-00E5FF?style=flat-square" alt="Profile"> &nbsp; Building at the edge of hardware and intelligence
+## 01 · About
 
-I’m **Mathews V Manoj**, a third-year Electronics and Communication Engineering student at **Muthoot Institute of Technology and Science**, Kerala. I work across embedded systems, FPGA design, RF engineering, and applied machine learning—turning simulations and prototypes into systems that solve real problems.
+I’m pursuing a **B.Tech in Electronics and Communication Engineering** at **Muthoot Institute of Technology and Science**, affiliated with **APJ Abdul Kalam Technological University**. I’m currently in my third year, with an expected graduation in 2028.
 
-Currently pursuing my B.Tech at **APJ Abdul Kalam Technological University** (expected 2028; **CGPA 9.28/10**). I’m also the founder and developer of **Focuno**, an AI-powered focus coaching platform.
+Alongside my studies, I founded **Focuno**, an AI-powered focus coaching platform. I lead its development from product thinking and feature design through implementation.
 
-## <img src="https://img.shields.io/badge/%2F%2F%20FEATURED%20MISSIONS-00E5FF?style=flat-square" alt="Featured projects"> &nbsp; Selected work
+My broader interests include defense technology, resilient navigation, intelligent embedded devices, and engineering tools that make sophisticated systems more accessible.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### What I care about
 
-### 🛰️ PRAMANA · NavIC spoofing resilience
-Simulation-based array calibration for NavIC L5 receivers, using CST embedded element patterns to support spoofing detection without anechoic-chamber measurements.
+- **Build with evidence:** simulate, measure, compare, and document the trade-offs.
+- **Make systems useful:** connect algorithms to hardware, people, and operating constraints.
+- **Keep learning across layers:** from electromagnetic fields and logic gates to data and product design.
 
-**63 s** detection · **6 m** mitigated position error · **48/48** simulated spoofer geometries
+---
 
-[Explore the research →](https://github.com/MathewsV-Manoj/ISPA-antispoofing-project)
+## 02 · Featured work
 
-</td>
-<td width="50%" valign="top">
+### 🛰️ PRAMANA — NavIC spoofing resilience
 
-### 📡 Broadband blade monopole
-Designed and simulated an antenna spanning **20 MHz–2.5 GHz** for airborne electronic-warfare applications. Used CST solver comparisons and automated parametric sweeps to extend the low-frequency edge from 127 MHz to 80 MHz.
+**Array calibration by electromagnetic simulation for deception resilience in NavIC receivers**
 
-Research internship · **NIT Calicut**
+A research project exploring whether CST-simulated embedded element patterns can support array-aided spoofing detection without anechoic-chamber calibration. The work combines a four-element NavIC L5 patch array, an HMM-based detector, and per-satellite null steering.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+| Simulated result | Outcome |
+|---|---:|
+| Detection time under a power-matched attack | **63 seconds** |
+| Position error after mitigation | **6 m** (vs. 2,400 m unprotected) |
+| Spoofer geometries detected | **48 / 48** |
+| Transmitters detected | **Up to 4** |
 
-### 🧠 RestorationNet · semiconductor image restoration
-Built a compact **0.96M-parameter** residual CNN for joint denoising and 2× super-resolution of inspection images.
+[View the project and reproducibility details →](https://github.com/MathewsV-Manoj/ISPA-antispoofing-project)  
+*Submitted to ISpA, India International Space Conclave 2026.*
 
-**27.99 dB PSNR** · **0.769 SSIM** · reproducible offline pipeline
+---
 
-[Explore the project →](https://github.com/MathewsV-Manoj/kla-restoration)
+### 📡 Broadband blade monopole — airborne electronic warfare
 
-</td>
-<td width="50%" valign="top">
+Designed and simulated a broadband blade monopole spanning **20 MHz to 2.5 GHz**. The work focused on wideband impedance matching, miniaturization, solver trade-offs, and automated CST parametric sweeps.
 
-### ⚡ Embedded, FPGA & IoT systems
-From Zynq-7000 hazard and fault detection to ESP32 sensor monitoring and Arduino robotics, I build and validate systems across hardware and firmware.
+- Extended the simulated low-frequency edge from **127 MHz to 80 MHz** within a 16 GB RAM constraint.
+- Compared FEM, Time Domain, and Integral Equation solvers.
+- Explored Wu-King resistive loading and benchmarked against Chu and Bode-Fano gain-bandwidth limits.
+- Completed during an antenna research internship at **NIT Calicut**.
 
-**Platforms:** ZedBoard · Basys 3 · ESP32 · Arduino · Raspberry Pi
+---
 
-</td>
-</tr>
-</table>
+### 🧠 RestorationNet — semiconductor image restoration
 
-## <img src="https://img.shields.io/badge/%2F%2F%20TECH%20STACK-00E5FF?style=flat-square" alt="Tech stack"> &nbsp; Tools in my lab
+A compact residual CNN for **joint denoising and 2× super-resolution** of semiconductor inspection images. Architecture selection followed controlled ablation against heavier attention and RRDB variants.
+
+| Model | Validation quality | Inference |
+|---|---:|---:|
+| Parameters | **0.96M** | — |
+| PSNR | **27.99 dB** | — |
+| SSIM | **0.769** | — |
+| Throughput | — | **54.6 images/sec** |
+
+A key finding: noisy pixels outside the nominal `[0, 1]` range can contain useful signal, so clipping them can hurt restoration. The project includes an offline inference pipeline and reproducible dependencies.
+
+[Explore the code and results →](https://github.com/MathewsV-Manoj/kla-restoration)
+
+---
+
+### ⚙️ Embedded systems, FPGA & IoT
+
+I build across firmware, digital logic, sensors, and physical prototypes:
+
+- **Hazard and fault detection on ZedBoard:** Verilog logic, simulation testbenches, onboard peripheral integration, and hardware validation.
+- **FPGA digital clock:** clock division, time counters, binary-to-BCD conversion, and SSD1306 OLED character rendering.
+- **Spoilage detection:** ESP32 and environmental sensors with threshold-based alerts for early prevention.
+- **Obstacle avoidance robot:** Arduino, ultrasonic sensing, and autonomous motor control.
+- **VigilLift:** sensor-fusion concept for elevator safety monitoring on the MYOSA ESP32 platform.
+
+**Platforms:** ZedBoard · Basys 3 · Zynq-7000 · ESP32 · Arduino · Raspberry Pi
+
+---
+
+### 🎯 Focuno — focus coaching
+
+I founded **Focuno**, an AI-powered productivity platform designed to help people maintain deep concentration through intelligent nudges and attention-management strategies. I manage the product end to end: user research, feature design, and technical development.
+
+---
+
+## 03 · Research & experience
+
+### Antenna Research Intern · NIT Calicut
+Researched a broadband blade monopole for airborne electronic-warfare applications. Worked on CST simulation, wideband matching, miniaturization, and solver comparison.
+
+### 5G Hybrid Internship · IIST, Trivandrum
+Studied 5G network architecture, network functions, communication flows, and next-generation wireless systems.
+
+### Founder & Developer · Focuno
+Leading product development for an AI-powered focus coaching platform, from user research to implementation.
+
+### Research preprint
+**“Simulation-Based Embedded-Pattern Calibration for Array-Aided GNSS Spoofing Detection: A NavIC L5 Study.”**  
+[Read the preprint →](https://doi.org/10.31224/8489)
+
+---
+
+## 04 · Skills & tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,arduino,matlab,linux,git&theme=dark" alt="Python, C, Arduino, MATLAB, Linux, and Git icons">
-
-<br><br>
-
-![Verilog](https://img.shields.io/badge/Verilog-101B3D?style=for-the-badge&logoColor=00E5FF)
-![VHDL](https://img.shields.io/badge/VHDL-101B3D?style=for-the-badge&logoColor=00E5FF)
-![Xilinx Vivado](https://img.shields.io/badge/Xilinx%20Vivado-101B3D?style=for-the-badge&logoColor=00E5FF)
-![CST Studio Suite](https://img.shields.io/badge/CST%20Studio%20Suite-101B3D?style=for-the-badge&logoColor=00E5FF)
-![Embedded C](https://img.shields.io/badge/Embedded%20C-101B3D?style=for-the-badge&logoColor=00E5FF)
-![ESP32](https://img.shields.io/badge/ESP32-101B3D?style=for-the-badge&logo=espressif&logoColor=00E5FF)
-![KiCad](https://img.shields.io/badge/KiCad-101B3D?style=for-the-badge&logo=kicad&logoColor=00E5FF)
-![NumPy](https://img.shields.io/badge/NumPy-101B3D?style=for-the-badge&logo=numpy&logoColor=00E5FF)
-![PyTorch](https://img.shields.io/badge/PyTorch-101B3D?style=for-the-badge&logo=pytorch&logoColor=00E5FF)
+<img src="https://skillicons.dev/icons?i=python,c,arduino,matlab,linux,git&theme=dark" alt="Python, C, Arduino, MATLAB, Linux, and Git">
 
 </div>
 
-## <img src="https://img.shields.io/badge/%2F%2F%20SIGNALS-00E5FF?style=flat-square" alt="Signals"> &nbsp; Recognition & research
+| Area | Tools and topics |
+|---|---|
+| **Programming** | Python · C · Embedded C · Verilog · VHDL |
+| **Digital design** | Xilinx Vivado · Zynq-7000 · Basys 3 · FPGA verification |
+| **RF & PCB** | CST Studio Suite · MATLAB · KiCad · antenna simulation |
+| **Embedded & IoT** | ESP32 · Arduino · Raspberry Pi · sensors · real-time systems |
+| **Data & ML** | NumPy · Pandas · CNNs · image restoration · ML fundamentals |
+| **Core engineering** | Digital circuits · hardware/software integration · wireless systems |
 
-- **Samsung Fellowship** — ISWDP Cohort 9, India Semiconductor Workforce Development Program
-- **e-Yantra Innovation Challenge** — Regional Finalist, 2025–26
-- **Claude Superhuman Hackathon** — Top 5
-- **National Road Safety Hackathon 2025** — Stage 2
-- **NPTEL Elite:** Robotics; Microsensors and Nanosensors; Machine Learning and Deep Learning
-- **Research preprint:** [Simulation-Based Embedded-Pattern Calibration for Array-Aided GNSS Spoofing Detection: A NavIC L5 Study](https://doi.org/10.31224/8489)
+---
 
-## <img src="https://img.shields.io/badge/%2F%2F%20TRANSMISSION-00E5FF?style=flat-square" alt="Contact"> &nbsp; Let’s build something meaningful
+## 05 · Education & recognition
 
-Interested in embedded intelligence, RF systems, navigation resilience, or ambitious hardware-software projects? [Reach out on LinkedIn](https://www.linkedin.com/in/mathews-v-manoj) or [send me an email](mailto:24ec357@mgits.ac.in).
+### B.Tech · Electronics and Communication Engineering
+**Muthoot Institute of Technology and Science** · APJ Abdul Kalam Technological University  
+Kerala, India · Expected 2028 · **CGPA 9.28 / 10**
+
+### Selected recognition
+
+- **Samsung Fellowship** — ISWDP Cohort 9, India Semiconductor Workforce Development Program.
+- **e-Yantra Innovation Challenge** — Regional Finalist, 2025–26.
+- **Claude Superhuman Hackathon** — Top 5.
+- **National Road Safety Hackathon 2025** — Advanced to Stage 2.
+- **MYOSA** — Selected for Development Stage.
+- **Mathematics Club Coordinator** — Muthoot Institute of Technology and Science.
+
+### Certifications
+
+NPTEL Elite: **Robotics** · **Microsensors and Nanosensors** · **Machine Learning and Deep Learning**  
+NIELIT: **Python Programming** · **Embedded Systems**  
+Intel: **Introduction to Semiconductors**
+
+---
+
+## 06 · GitHub activity
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,55:101B3D,100:070B1A&height=100&section=footer&animation=fadeIn" width="100%" alt="Animated sci-fi blue footer">
+<img src="https://github-readme-stats.vercel.app/api?username=MathewsV-Manoj&show_icons=true&hide_border=true&bg_color=171A1C&title_color=E3C68B&text_color=E8E6DF&icon_color=9AB58D&ring_color=9AB58D" height="170" alt="GitHub profile statistics">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MathewsV-Manoj&layout=compact&hide_border=true&bg_color=171A1C&title_color=E3C68B&text_color=E8E6DF" height="170" alt="Most used programming languages">
 
-<sub>DESIGNED IN KERALA · BUILT WITH CURIOSITY · ALWAYS ITERATING</sub>
+<br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MathewsV-Manoj&bg_color=171A1C&color=E8E6DF&line=9AB58D&point=E3C68B&area=true&hide_border=true" width="95%" alt="Animated contribution activity graph">
+
+</div>
+
+---
+
+## 07 · Let’s connect
+
+I’m always glad to connect with people working on **embedded intelligence, RF systems, FPGA design, navigation resilience, and practical AI**.
+
+<div align="center">
+
+<a href="https://mathewvadakel.netlify.app"><img src="https://img.shields.io/badge/Explore%20my%20portfolio-29352F?style=for-the-badge&logo=vercel&logoColor=E3C68B" alt="Explore portfolio"></a>
+<a href="https://www.linkedin.com/in/mathews-v-manoj"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-29352F?style=for-the-badge&logo=linkedin&logoColor=E3C68B" alt="Connect on LinkedIn"></a>
+<a href="mailto:24ec357@mgits.ac.in"><img src="https://img.shields.io/badge/Email%20me-29352F?style=for-the-badge&logo=gmail&logoColor=E3C68B" alt="Email"></a>
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9AB58D,55:29352F,100:171A1C&height=150&section=footer&animation=fadeIn" width="100%" alt="Animated sage and graphite footer">
+
+<sub>KERALA, INDIA · ENGINEER WITH CURIOSITY · BUILD WITH PURPOSE</sub>
 
 </div>
