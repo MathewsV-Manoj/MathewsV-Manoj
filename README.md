@@ -62,7 +62,7 @@ My broader interests include defense technology, resilient navigation, intellige
 - **Make systems useful:** connect algorithms to hardware, people, and operating constraints.
 - **Keep learning across layers:** from electromagnetic fields and logic gates to data and product design.
 
-<div align="center"><img src="./assets/signal-trace.svg" width="100%" alt="Animated crimson signal divider"></div>
+<div align="center"><img src="./assets/batcomputer-telemetry.svg" width="100%" alt="Animated Batcomputer tactical telemetry HUD"></div>
 
 ## 02 · Featured work
 
@@ -130,7 +130,7 @@ I build across firmware, digital logic, sensors, and physical prototypes:
 
 I founded **Focuno**, an AI-powered productivity platform designed to help people maintain deep concentration through intelligent nudges and attention-management strategies. I manage the product end to end: user research, feature design, and technical development.
 
-<div align="center"><img src="./assets/signal-trace.svg" width="100%" alt="Animated crimson signal divider"></div>
+<div align="center"><img src="./assets/gotham-noir-divider.svg" width="100%" alt="Animated Gotham noir crest divider"></div>
 
 ## 03 · Research & experience
 
@@ -189,7 +189,7 @@ NPTEL Elite: **Robotics** · **Microsensors and Nanosensors** · **Machine Learn
 NIELIT: **Python Programming** · **Embedded Systems**  
 Intel: **Introduction to Semiconductors**
 
-<div align="center"><img src="./assets/signal-trace.svg" width="100%" alt="Animated crimson signal divider"></div>
+<div align="center"><img src="./assets/gotham-noir-divider.svg" width="100%" alt="Animated Gotham noir crest divider"></div>
 
 ## 06 · GitHub activity
 
@@ -218,7 +218,7 @@ I’m always glad to connect with people working on **embedded intelligence, RF 
 
 <br><br>
 
-<img src="./assets/signal-trace.svg" width="100%" alt="Animated crimson signal footer">
+<img src="./assets/arkham-noir-footer.svg" width="100%" alt="Animated Gotham skyline noir footer">
 
 <sub>KERALA, INDIA · ENGINEER WITH CURIOSITY · BUILD WITH PURPOSE</sub>
 

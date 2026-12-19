@@ -1,0 +1,55 @@
+<svg viewBox="0 0 1200 130" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gotham Skyline Noir Footer">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0B090B"/>
+      <stop offset="100%" stop-color="#171014"/>
+    </linearGradient>
+    <linearGradient id="beamGrad" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#E8C9B8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#E8C9B8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="8" y="8" width="1184" height="114" rx="10"/>
+    </clipPath>
+    <style>
+      .rain { stroke: #C77B7E; stroke-width: 0.7; opacity: 0.22; animation: rainFall 1.8s linear infinite; }
+      .rain-slow { stroke: #E8C9B8; stroke-width: 0.5; opacity: 0.14; animation: rainFall 2.6s linear infinite; }
+      .signal-beam { transform-origin: 600px 122px; animation: beamSway 7s ease-in-out infinite; }
+      @keyframes rainFall {
+        0% { transform: translateY(-30px) translateX(6px); }
+        100% { transform: translateY(130px) translateX(-14px); }
+      }
+      @keyframes beamSway {
+        0%, 100% { transform: rotate(-10deg); }
+        50% { transform: rotate(10deg); }
+      }
+    </style>
+  </defs>
+
+  <rect x="8" y="8" width="1184" height="114" rx="10" fill="url(#skyGrad)" stroke="#302326" stroke-width="1.2"/>
+
+  <g clip-path="url(#footerClip)">
+    <!-- Subtle Searchlight Beam -->
+    <polygon points="575,122 625,122 710,8 490,8" fill="url(#beamGrad)" class="signal-beam"/>
+
+    <!-- Minimalist Gothic Skyline Silhouette -->
+    <path fill="#070607" d="M8,122 L8,92 L38,92 L38,76 L58,76 L58,98 L88,98 L88,64 L112,64 L112,86 L150,86 L150,56 L176,56 L176,92 L220,92 L220,72 L248,72 L248,100 L295,100 L295,62 L320,62 L320,88 L380,88 L380,74 L415,74 L415,96 L480,96 L480,68 L510,68 L510,94 L690,94 L690,66 L720,66 L720,96 L785,96 L785,74 L820,74 L820,88 L880,88 L880,62 L905,62 L905,100 L952,100 L952,72 L980,72 L980,92 L1024,92 L1024,56 L1050,56 L1050,86 L1088,86 L1088,64 L1112,64 L1112,98 L1142,98 L1142,76 L1162,76 L1162,92 L1192,92 L1192,122 Z"/>
+
+    <!-- Atmospheric Noir Rain -->
+    <g class="rain">
+      <line x1="120" y1="0" x2="112" y2="24"/>
+      <line x1="280" y1="10" x2="272" y2="34"/>
+      <line x1="440" y1="-10" x2="432" y2="14"/>
+      <line x1="760" y1="5" x2="752" y2="29"/>
+      <line x1="920" y1="-5" x2="912" y2="19"/>
+      <line x1="1080" y1="8" x2="1072" y2="32"/>
+    </g>
+    <g class="rain-slow">
+      <line x1="200" y1="-15" x2="194" y2="10"/>
+      <line x1="520" y1="0" x2="514" y2="25"/>
+      <line x1="680" y1="-8" x2="674" y2="17"/>
+      <line x1="840" y1="12" x2="834" y2="37"/>
+      <line x1="1000" y1="-12" x2="994" y2="13"/>
+    </g>
+  </g>
+</svg>

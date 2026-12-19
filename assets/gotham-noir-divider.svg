@@ -1,0 +1,42 @@
+<svg viewBox="0 0 1200 48" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gotham Noir Divider">
+  <defs>
+    <linearGradient id="lineFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#100D10" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#7D3B45" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#E8C9B8" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#7D3B45" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#100D10" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .pulse-node { animation: nodePulse 2.8s ease-in-out infinite; }
+      .travel-dot-l { animation: travelL 4s ease-in-out infinite; }
+      .travel-dot-r { animation: travelR 4s ease-in-out infinite; }
+      @keyframes nodePulse {
+        0%, 100% { opacity: 0.55; transform: scale(0.96); transform-origin: 600px 24px; }
+        50% { opacity: 1; transform: scale(1.06); transform-origin: 600px 24px; }
+      }
+      @keyframes travelL {
+        0% { transform: translateX(0px); opacity: 0; }
+        20% { opacity: 0.9; }
+        80% { opacity: 0.9; }
+        100% { transform: translateX(-420px); opacity: 0; }
+      }
+      @keyframes travelR {
+        0% { transform: translateX(0px); opacity: 0; }
+        20% { opacity: 0.9; }
+        80% { opacity: 0.9; }
+        100% { transform: translateX(420px); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <line x1="60" y1="24" x2="1140" y2="24" stroke="url(#lineFade)" stroke-width="1.2"/>
+  <circle cx="570" cy="24" r="2" fill="#E8C9B8" class="travel-dot-l"/>
+  <circle cx="630" cy="24" r="2" fill="#E8C9B8" class="travel-dot-r"/>
+
+  <!-- Center Geometric Bat Crest -->
+  <g class="pulse-node">
+    <polygon points="600,6 618,24 600,42 582,24" fill="#100D10" stroke="#C77B7E" stroke-width="1"/>
+    <path fill="#E8C9B8" d="M600,17 L601.5,20 L604,18.5 L605,21.5 C610,19.5 615,19 620,20.5 C615.5,23 613,26 612.5,28.5 C609,26.5 605.5,27 603,29.5 L600,33 L597,29.5 C594.5,27 591,26.5 587.5,28.5 C587,26 584.5,23 580,20.5 C585,19 590,19.5 595,21.5 L596,18.5 L598.5,20 Z"/>
+  </g>
+</svg>
