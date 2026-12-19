@@ -20,6 +20,10 @@
 <a href="mailto:24ec357@mgits.ac.in"><img src="https://img.shields.io/badge/CONTACT-302326?style=for-the-badge&logo=gmail&logoColor=E8C9B8" alt="Email"></a>
 <a href="https://github.com/MathewsV-Manoj"><img src="https://komarev.com/ghpvc/?username=MathewsV-Manoj&style=for-the-badge&color=7D3B45&label=PROFILE+VISITORS" alt="Profile visitor count"></a>
 
+<br><br>
+
+<img src="./assets/bat-signal.svg" width="100%" alt="Animated Bat Signal sweeping above Gotham as bats fly across the skyline">
+
 </div>
 
 <br>
