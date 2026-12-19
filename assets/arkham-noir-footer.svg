@@ -1,61 +1,63 @@
-<svg viewBox="0 0 1200 150" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Dark Knight Gotham Skyline Closing">
+<svg viewBox="0 0 1200 155" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gotham Skyline — Obsidian & Platinum Closing">
   <defs>
-    <linearGradient id="gSky" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#070607"/>
-      <stop offset="65%" stop-color="#120D11"/>
-      <stop offset="100%" stop-color="#1A1216"/>
+    <linearGradient id="nightSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#050506"/>
+      <stop offset="68%" stop-color="#101114"/>
+      <stop offset="100%" stop-color="#191B20"/>
     </linearGradient>
-    <linearGradient id="gBeam" x1="50%" y1="100%" x2="50%" y2="0%">
-      <stop offset="0%" stop-color="#E8C9B8" stop-opacity="0.24"/>
-      <stop offset="55%" stop-color="#C77B7E" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#E8C9B8" stop-opacity="0"/>
+    <linearGradient id="searchBeam" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#E8ECF2" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#A6AEBA" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#E8ECF2" stop-opacity="0"/>
     </linearGradient>
-    <filter id="skyGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="8"/>
+    <filter id="beamBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="9"/>
     </filter>
-    <clipPath id="skyClip">
-      <rect x="8" y="8" width="1184" height="134" rx="12"/>
+    <clipPath id="footerSkyClip">
+      <rect x="8" y="8" width="1184" height="139" rx="12"/>
     </clipPath>
     <style>
-      .beam-group { transform-origin: 600px 142px; animation: slowSway 11s ease-in-out infinite; }
-      .rain-near { stroke: #E8C9B8; stroke-width: 0.6; opacity: 0.14; animation: rainD 2.4s linear infinite; }
-      .rain-far { stroke: #C77B7E; stroke-width: 0.45; opacity: 0.10; animation: rainD 3.6s linear infinite; }
-      @keyframes slowSway {
+      .sway-beam { transform-origin: 600px 147px; animation: gentleSway 12s ease-in-out infinite; }
+      .rain-l1 { stroke: #E2E7EF; stroke-width: 0.55; opacity: 0.14; animation: rainFall 2.6s linear infinite; }
+      .rain-l2 { stroke: #9AA1AC; stroke-width: 0.45; opacity: 0.09; animation: rainFall 3.8s linear infinite; }
+      @keyframes gentleSway {
         0%, 100% { transform: rotate(-6deg); }
         50%      { transform: rotate(6deg); }
       }
-      @keyframes rainD {
+      @keyframes rainFall {
         0%   { transform: translateY(-35px) translateX(8px); }
-        100% { transform: translateY(155px) translateX(-14px); }
+        100% { transform: translateY(160px) translateX(-14px); }
       }
     </style>
   </defs>
 
-  <rect x="8" y="8" width="1184" height="134" rx="12" fill="url(#gSky)" stroke="#2A2024" stroke-width="1.2"/>
+  <rect x="8" y="8" width="1184" height="139" rx="12" fill="url(#nightSky)" stroke="#26282C" stroke-width="1.2"/>
 
-  <g clip-path="url(#skyClip)">
-    <!-- Soft Searchlight Cone + Projected Dark Knight Silhouette -->
-    <g class="beam-group">
-      <polygon points="582,142 618,142 745,8 455,8" fill="url(#gBeam)"/>
-      <ellipse cx="600" cy="48" rx="54" ry="22" fill="#E8C9B8" opacity="0.16" filter="url(#skyGlow)"/>
-      <g transform="translate(600, 48) scale(0.19)" opacity="0.62">
-        <path fill="#0A080A" d="
-          M 0,-52 L 5,-44 L 12,-76 L 24,-34 L 58,-34 L 88,-66 L 196,-66
-          C 172,-44 156,-18 150,4 C 138,-6 122,-8 108,2 C 94,-8 76,-6 62,10
-          C 42,6 22,18 12,42 L 0,66 L -12,42 C -22,18 -42,6 -62,10
-          C -76,-6 -94,-8 -108,2 C -122,-8 -138,-6 -150,4
-          C -156,-18 -172,-44 -196,-66 L -88,-66 L -58,-34 L -24,-34 L -12,-76 L -5,-44 Z"/>
+  <g clip-path="url(#footerSkyClip)">
+    <!-- Soft Searchlight Cone + Exact Nolan Dark Knight Signal -->
+    <g class="sway-beam">
+      <polygon points="582,147 618,147 760,8 440,8" fill="url(#searchBeam)"/>
+      <ellipse cx="600" cy="48" rx="64" ry="22" fill="#E8ECF2" opacity="0.16" filter="url(#beamBlur)"/>
+      <g transform="translate(600, 48) scale(0.18)" opacity="0.72">
+        <path fill="#070708" d="
+          M 0,-42 C 5,-42 10,-43 13,-46 L 17,-66 L 22,-36
+          C 32,-26 48,-24 64,-29 C 84,-35 94,-46 98,-62 L 246,-62
+          C 214,-44 190,-22 174,8 C 146,-4 106,-2 70,12 C 38,24 14,48 0,84
+          C -14,48 -38,24 -70,12 C -106,-2 -146,-4 -174,8
+          C -190,-22 -214,-44 -246,-62 L -98,-62
+          C -94,-46 -84,-35 -64,-29 C -48,-24 -32,-26 -22,-36
+          L -17,-66 L -13,-46 C -10,-43 -5,-42 0,-42 Z"/>
       </g>
     </g>
 
     <!-- Distant Haze Skyline -->
-    <path fill="#110D10" d="M8,142 L8,104 L46,104 L46,84 L68,84 L68,108 L112,108 L112,74 L144,74 L144,100 L198,100 L198,66 L224,66 L224,96 L286,96 L286,78 L322,78 L322,110 L388,110 L388,68 L414,68 L414,98 L496,98 L496,82 L532,82 L532,108 L668,108 L668,82 L704,82 L704,98 L786,98 L786,68 L812,68 L812,110 L878,110 L878,78 L914,78 L914,96 L976,96 L976,66 L1002,66 L1002,100 L1056,100 L1056,74 L1088,74 L1088,108 L1132,108 L1132,84 L1154,84 L1154,104 L1192,104 L1192,142 Z"/>
+    <path fill="#0F1013" d="M8,147 L8,106 L46,106 L46,84 L68,84 L68,110 L112,110 L112,74 L144,74 L144,102 L198,102 L198,66 L224,66 L224,98 L286,98 L286,78 L322,78 L322,112 L388,112 L388,68 L414,68 L414,100 L496,100 L496,82 L532,82 L532,110 L668,110 L668,82 L704,82 L704,100 L786,100 L786,68 L812,68 L812,112 L878,112 L878,78 L914,78 L914,98 L976,98 L976,66 L1002,66 L1002,102 L1056,102 L1056,74 L1088,74 L1088,110 L1132,110 L1132,84 L1154,84 L1154,106 L1192,106 L1192,147 Z"/>
 
-    <!-- Foreground Crisp Obsidian Skyline -->
-    <path fill="#060506" d="M8,142 L8,114 L34,114 L34,94 L54,94 L54,118 L92,118 L92,82 L116,82 L116,108 L164,108 L164,76 L186,76 L186,112 L242,112 L242,90 L268,90 L268,118 L334,118 L334,80 L358,80 L358,108 L430,108 L430,92 L456,92 L456,118 L528,118 L528,96 L552,96 L552,116 L648,116 L648,96 L672,96 L672,118 L744,118 L744,92 L770,92 L770,108 L842,108 L842,80 L866,80 L866,118 L932,118 L932,90 L958,90 L958,112 L1014,112 L1014,76 L1036,76 L1036,108 L1084,108 L1084,82 L1108,82 L1108,118 L1146,118 L1146,94 L1166,94 L1166,114 L1192,114 L1192,142 Z"/>
+    <!-- Foreground Obsidian Skyline -->
+    <path fill="#050506" d="M8,147 L8,116 L34,116 L34,94 L54,94 L54,120 L92,120 L92,82 L116,82 L116,110 L164,110 L164,76 L186,76 L186,114 L242,114 L242,90 L268,90 L268,120 L334,120 L334,80 L358,80 L358,110 L430,110 L430,92 L456,92 L456,120 L528,120 L528,96 L552,96 L552,118 L648,118 L648,96 L672,96 L672,120 L744,120 L744,92 L770,92 L770,110 L842,110 L842,80 L866,80 L866,120 L932,120 L932,90 L958,90 L958,114 L1014,114 L1014,76 L1036,76 L1036,110 L1084,110 L1084,82 L1108,82 L1108,120 L1146,120 L1146,94 L1166,94 L1166,116 L1192,116 L1192,147 Z"/>
 
-    <!-- Ultra-Fine Atmospheric Rain -->
-    <g class="rain-near">
+    <!-- Fine Atmospheric Rain -->
+    <g class="rain-l1">
       <line x1="110" y1="0" x2="103" y2="26"/>
       <line x1="295" y1="12" x2="288" y2="38"/>
       <line x1="480" y1="-8" x2="473" y2="18"/>
@@ -63,7 +65,7 @@
       <line x1="905" y1="-10" x2="898" y2="16"/>
       <line x1="1090" y1="10" x2="1083" y2="36"/>
     </g>
-    <g class="rain-far">
+    <g class="rain-l2">
       <line x1="195" y1="-15" x2="190" y2="10"/>
       <line x1="390" y1="4" x2="385" y2="29"/>
       <line x1="590" y1="-12" x2="585" y2="13"/>
