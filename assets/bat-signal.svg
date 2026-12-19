@@ -1,74 +1,38 @@
-<!-- Original Batman-inspired Gotham night animation for the profile README. -->
+<!-- Cinematic, Dark Knight-inspired flashing Bat-symbol intro. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
-  <title id="title">The Bat Signal over Gotham</title>
-  <desc id="desc">A golden bat signal sweeps across a midnight skyline as bats fly past.</desc>
+  <title id="title">The Dark Knight signal</title>
+  <desc id="desc">A sharply defined black bat symbol flashes into view through a burst of cold white light against a dark, smoky Gotham night.</desc>
   <defs>
-    <linearGradient id="sky" x2="0" y2="1">
-      <stop stop-color="#080b16"/>
-      <stop offset="1" stop-color="#17101a"/>
+    <radialGradient id="night">
+      <stop offset="0" stop-color="#18212c"/>
+      <stop offset=".52" stop-color="#090c12"/>
+      <stop offset="1" stop-color="#030407"/>
+    </radialGradient>
+    <radialGradient id="flash">
+      <stop offset="0" stop-color="#fff" stop-opacity=".95"/>
+      <stop offset=".16" stop-color="#e9f1fa" stop-opacity=".72"/>
+      <stop offset=".48" stop-color="#9caebe" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#71869d" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+    <linearGradient id="edge" x2="0" y2="1">
+      <stop stop-color="#d4e0ec" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#58697b" stop-opacity=".05"/>
     </linearGradient>
-    <linearGradient id="beam" x1="0" y1="1" x2="1" y2="0">
-      <stop stop-color="#f6c95d" stop-opacity=".05"/>
-      <stop offset=".55" stop-color="#f6c95d" stop-opacity=".19"/>
-      <stop offset="1" stop-color="#fff1a8" stop-opacity=".03"/>
-    </linearGradient>
-    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="8" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <g id="bat">
-      <path d="M0 0 C-7 -7 -14 -8 -21 -3 L-25 -11 L-29 -4 L-37 -8 L-35 1 L-43 5 L-33 8 L-29 15 L-23 10 L-16 13 L-10 8 L-5 11 L0 7 L5 11 L10 8 L16 13 L23 10 L29 15 L33 8 L43 5 L35 1 L37 -8 L29 -4 L25 -11 L21 -3 C14 -8 7 -7 0 0Z" fill="#070912"/>
-    </g>
   </defs>
-  <rect width="1200" height="260" rx="18" fill="url(#sky)"/>
-  <g fill="#e8d9ad" opacity=".68">
-    <circle cx="166" cy="43" r="1.4"/><circle cx="292" cy="73" r="1"/>
-    <circle cx="449" cy="35" r="1.2"/><circle cx="586" cy="64" r="1"/>
-    <circle cx="817" cy="36" r="1.5"/><circle cx="1043" cy="56" r="1"/>
-    <circle cx="1113" cy="29" r="1.2"/><circle cx="933" cy="81" r="1"/>
-  </g>
-  <circle cx="946" cy="78" r="35" fill="#e9d7ac" opacity=".08"/>
-  <path d="M70 230 L70 160 L95 160 L95 133 L120 133 L120 177 L143 177 L143 119 L179 119 L179 155 L202 155 L202 102 L233 102 L233 171 L255 171 L255 145 L290 145 L290 230Z" fill="#11131d"/>
-  <path d="M286 230 L286 178 L320 178 L320 143 L347 143 L347 118 L381 118 L381 169 L403 169 L403 91 L438 91 L438 136 L466 136 L466 168 L497 168 L497 126 L524 126 L524 230Z" fill="#171720"/>
-  <path d="M514 230 L514 164 L546 164 L546 123 L577 123 L577 151 L607 151 L607 108 L636 108 L636 144 L664 144 L664 170 L694 170 L694 230Z" fill="#11131d"/>
-  <path d="M680 230 L680 157 L714 157 L714 122 L742 122 L742 94 L777 94 L777 145 L802 145 L802 131 L834 131 L834 169 L861 169 L861 230Z" fill="#171720"/>
-  <path d="M847 230 L847 171 L875 171 L875 134 L909 134 L909 155 L938 155 L938 112 L970 112 L970 145 L1001 145 L1001 98 L1038 98 L1038 164 L1065 164 L1065 137 L1097 137 L1097 176 L1130 176 L1130 230Z" fill="#11131d"/>
-  <g fill="#d7ad61" opacity=".35">
-    <path d="M217 116h4v8h-4zm0 17h4v8h-4zm204-28h4v9h-4zm157 30h4v8h-4zm199-13h4v8h-4zm211 9h4v8h-4z"/>
-  </g>
-  <path d="M77 224 L752 22 L1058 22 L92 240Z" fill="url(#beam)" opacity=".72">
-    <animate attributeName="opacity" values=".32;.78;.32" dur="4.8s" repeatCount="indefinite"/>
-  </path>
-  <path d="M85 219 L702 29" stroke="#f4cf72" stroke-width="2" opacity=".28">
-    <animate attributeName="opacity" values=".08;.42;.08" dur="4.8s" repeatCount="indefinite"/>
-  </path>
-  <g transform="translate(394 104) scale(.55)" filter="url(#glow)" opacity=".85">
-    <use href="#bat"/>
-  </g>
-  <g opacity=".94">
-    <g transform="translate(0 0)">
-      <use href="#bat" transform="translate(0 0) scale(.20)">
-        <animateTransform attributeName="transform" type="translate" values="220 96;760 58" dur="8s" repeatCount="indefinite"/>
-      </use>
-      <animate attributeName="opacity" values=".2;1;.2" dur="1s" repeatCount="indefinite"/>
-    </g>
-    <g transform="translate(0 0)">
-      <use href="#bat" transform="translate(0 0) scale(.14)">
-        <animateTransform attributeName="transform" type="translate" values="370 66;910 92" dur="10s" begin="-3s" repeatCount="indefinite"/>
-      </use>
-    </g>
-    <g transform="translate(0 0)">
-      <use href="#bat" transform="translate(0 0) scale(.12)">
-        <animateTransform attributeName="transform" type="translate" values="660 115;1120 72" dur="9s" begin="-5s" repeatCount="indefinite"/>
-      </use>
-    </g>
-  </g>
-  <g transform="translate(70 228)">
-    <circle r="10" fill="#f2bf59" opacity=".55" filter="url(#glow)"/>
-    <path d="M-9 -3 L7 -8 L10 -4 L-5 1 L-7 7 L-11 7 L-10 1Z" fill="#ecc56b"/>
-    <path d="M-3 -8 L20 -71 L27 -75 L2 -6Z" fill="#f2c75f" opacity=".36">
-      <animate attributeName="opacity" values=".12;.5;.12" dur="4.8s" repeatCount="indefinite"/>
+  <rect width="1200" height="260" rx="18" fill="url(#night)"/>
+  <ellipse cx="600" cy="128" rx="300" ry="120" fill="url(#flash)" opacity="0">
+    <animate attributeName="opacity" values="0;.05;.9;.1;0;.42;0" keyTimes="0;.28;.34;.42;.68;.73;1" dur="5.8s" repeatCount="indefinite"/>
+  </ellipse>
+  <path d="M0 220 L84 220 L84 190 L111 190 L111 211 L150 211 L150 176 L174 176 L174 205 L215 205 L215 185 L246 185 L246 220 L309 220 L309 197 L338 197 L338 215 L386 215 L386 183 L414 183 L414 210 L462 210 L462 192 L494 192 L494 222 L555 222 L555 202 L584 202 L584 214 L631 214 L631 183 L661 183 L661 213 L706 213 L706 193 L738 193 L738 221 L792 221 L792 187 L821 187 L821 207 L865 207 L865 177 L897 177 L897 213 L944 213 L944 195 L974 195 L974 219 L1033 219 L1033 185 L1063 185 L1063 207 L1112 207 L1112 179 L1142 179 L1142 220 L1200 220 L1200 260 L0 260Z" fill="#05070a" opacity=".9"/>
+  <path d="M0 220H1200" stroke="url(#edge)" stroke-width="1"/>
+  <g transform="translate(600 124)">
+    <path d="M0 -37 C-25 -58 -55 -62 -83 -43 L-102 -65 L-110 -38 L-141 -53 L-134 -18 L-166 -8 L-127 10 L-112 43 L-85 19 L-55 34 L-30 13 L-13 25 L0 12 L13 25 L30 13 L55 34 L85 19 L112 43 L127 10 L166 -8 L134 -18 L141 -53 L110 -38 L102 -65 L83 -43 C55 -62 25 -58 0 -37Z" fill="#020305" stroke="#758697" stroke-opacity=".36" stroke-width="1.5">
+      <animate attributeName="opacity" values=".04;.08;1;.18;.04;1;.08" keyTimes="0;.28;.34;.42;.68;.73;1" dur="5.8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 -29 C-24 -48 -53 -52 -78 -36 L-101 -55 L-103 -29 L-125 -39 L-120 -11 L-145 -5 L-120 7 L-107 32 L-82 12 L-53 26 L-29 7 L-12 18 L0 6 L12 18 L29 7 L53 26 L82 12 L107 32 L120 7 L145 -5 L120 -11 L125 -39 L103 -29 L101 -55 L78 -36 C53 -52 24 -48 0 -29Z" fill="none" stroke="#d5e0eb" stroke-opacity="0">
+      <animate attributeName="stroke-opacity" values="0;0;.9;.12;0;.72;0" keyTimes="0;.28;.34;.42;.68;.73;1" dur="5.8s" repeatCount="indefinite"/>
     </path>
   </g>
-  <text x="600" y="245" text-anchor="middle" fill="#d7bd82" opacity=".74" font-family="Verdana, sans-serif" font-size="11" letter-spacing="5">GOTHAM NEEDS ITS GUARDIAN</text>
+  <text x="600" y="239" text-anchor="middle" fill="#8996a5" opacity=".66" font-family="Arial, sans-serif" font-size="10" letter-spacing="6">THE NIGHT IS DARKEST BEFORE DAWN</text>
 </svg>
