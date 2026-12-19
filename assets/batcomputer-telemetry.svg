@@ -1,108 +1,182 @@
-<svg viewBox="0 0 1200 180" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Batcomputer Tactical Telemetry HUD">
+<svg viewBox="0 0 1200 260" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Dark Knight Emblem — Cinematic Metallic Reveal">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B090B"/>
-      <stop offset="50%" stop-color="#130E12"/>
-      <stop offset="100%" stop-color="#0A080A"/>
+    <!-- Deep cinematic obsidian vignette -->
+    <radialGradient id="dkBg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#191317"/>
+      <stop offset="52%" stop-color="#0C0A0C"/>
+      <stop offset="100%" stop-color="#050406"/>
+    </radialGradient>
+
+    <!-- Soft ambient back-glow behind the emblem -->
+    <radialGradient id="dkAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C77B7E" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#7D3B45" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#050406" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Brushed dark-titanium emblem body -->
+    <linearGradient id="dkMetal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2B2428"/>
+      <stop offset="42%" stop-color="#141114"/>
+      <stop offset="62%" stop-color="#0B090B"/>
+      <stop offset="100%" stop-color="#1E181B"/>
     </linearGradient>
-    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#C77B7E" stop-opacity="0"/>
-      <stop offset="80%" stop-color="#C77B7E" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#E8C9B8" stop-opacity="0.65"/>
+
+    <!-- Beveled edge stroke gradient -->
+    <linearGradient id="dkEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8C9B8" stop-opacity="0.9"/>
+      <stop offset="35%" stop-color="#C77B7E" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#3A2C30" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#E8C9B8" stop-opacity="0.85"/>
     </linearGradient>
-    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7D3B45" stop-opacity="0.2"/>
-      <stop offset="50%" stop-color="#E8C9B8" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#7D3B45" stop-opacity="0.2"/>
+
+    <!-- Moving liquid specular sheen across the bat emblem -->
+    <linearGradient id="dkSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E8C9B8" stop-opacity="0"/>
+      <stop offset="42%" stop-color="#E8C9B8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F6E6DC" stop-opacity="0.48"/>
+      <stop offset="54%" stop-color="#C77B7E" stop-opacity="0.22"/>
+      <stop offset="62%" stop-color="#E8C9B8" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#E8C9B8" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1.4 0; 1.4 0" dur="6.8s" repeatCount="indefinite"/>
     </linearGradient>
-    <clipPath id="hudClip">
-      <rect x="8" y="8" width="1184" height="164" rx="10"/>
+
+    <!-- Soft volumetric mist blur -->
+    <filter id="mistBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+
+    <!-- Razor emblem soft rim glow -->
+    <filter id="emblemShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.85"/>
+    </filter>
+
+    <!-- Exact The Dark Knight (Nolan/Bale) angular bat emblem centered at (0,0) -->
+    <path id="darkKnightLogo" d="
+      M 0,-52
+      L 5,-44
+      L 12,-76
+      L 24,-34
+      L 58,-34
+      L 88,-66
+      L 196,-66
+      C 172,-44 156,-18 150,4
+      C 138,-6 122,-8 108,2
+      C 94,-8 76,-6 62,10
+      C 42,6 22,18 12,42
+      L 0,66
+      L -12,42
+      C -22,18 -42,6 -62,10
+      C -76,-6 -94,-8 -108,2
+      C -122,-8 -138,-6 -150,4
+      C -156,-18 -172,-44 -196,-66
+      L -88,-66
+      L -58,-34
+      L -24,-34
+      L -12,-76
+      L -5,-44
+      Z"/>
+
+    <clipPath id="dkClip">
+      <rect x="8" y="8" width="1184" height="244" rx="12"/>
     </clipPath>
+
+    <clipPath id="logoClip">
+      <use href="#darkKnightLogo"/>
+    </clipPath>
+
     <style>
-      .grid-line { stroke: #302326; stroke-width: 0.75; opacity: 0.55; }
-      .hud-text { font-family: 'JetBrains Mono', 'Fira Code', monospace; fill: #E8C9B8; font-size: 10px; letter-spacing: 2px; opacity: 0.75; }
-      .hud-sub { font-family: 'JetBrains Mono', 'Fira Code', monospace; fill: #C77B7E; font-size: 9px; letter-spacing: 1.5px; opacity: 0.65; }
-      .pulse-ring { transform-origin: 600px 90px; animation: pulse 4s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-      .pulse-ring-2 { transform-origin: 600px 90px; animation: pulse 4s cubic-bezier(0.22, 1, 0.36, 1) 2s infinite; }
-      .radar-sweep { transform-origin: 155px 90px; animation: spin 6s linear infinite; }
-      .scanline { animation: scan 5s linear infinite; }
-      .wave-anim { stroke-dasharray: 12 6; animation: dash 3s linear infinite; }
-      .bat-glow { animation: batPulse 3.5s ease-in-out infinite; }
-      @keyframes pulse {
-        0% { transform: scale(0.35); opacity: 0.7; }
-        100% { transform: scale(1.65); opacity: 0; }
+      .mist-l { animation: driftL 18s ease-in-out infinite alternate; }
+      .mist-r { animation: driftR 22s ease-in-out infinite alternate; }
+      .aura-breathe { transform-origin: 600px 128px; animation: breathe 8s ease-in-out infinite; }
+      .edge-trace { stroke-dasharray: 140 960; animation: contourTrace 7.5s linear infinite; }
+      .dk-title { font-family: 'JetBrains Mono', 'SF Pro Display', 'Segoe UI', sans-serif; fill: #E8C9B8; font-size: 11px; letter-spacing: 5.5px; opacity: 0.72; }
+      .dk-meta { font-family: 'JetBrains Mono', monospace; fill: #C77B7E; font-size: 9px; letter-spacing: 2.5px; opacity: 0.55; }
+      .ember-1 { animation: rise1 9s linear infinite; }
+      .ember-2 { animation: rise2 12s linear infinite; }
+      .ember-3 { animation: rise3 10.5s linear infinite; }
+
+      @keyframes driftL {
+        from { transform: translateX(-40px) translateY(0px); }
+        to   { transform: translateX(50px) translateY(-10px); }
       }
-      @keyframes spin {
-        from { transform: rotate(0deg); }
-        to { transform: rotate(360deg); }
+      @keyframes driftR {
+        from { transform: translateX(45px) translateY(5px); }
+        to   { transform: translateX(-45px) translateY(-12px); }
       }
-      @keyframes scan {
-        0% { transform: translateX(-120px); }
-        100% { transform: translateX(1320px); }
+      @keyframes breathe {
+        0%, 100% { opacity: 0.65; transform: scale(0.96); }
+        50%      { opacity: 1; transform: scale(1.06); }
       }
-      @keyframes dash {
-        to { stroke-dashoffset: -36; }
+      @keyframes contourTrace {
+        from { stroke-dashoffset: 1100; }
+        to   { stroke-dashoffset: 0; }
       }
-      @keyframes batPulse {
-        0%, 100% { opacity: 0.28; }
-        50% { opacity: 0.62; }
+      @keyframes rise1 {
+        0%   { transform: translateY(40px) translateX(0px); opacity: 0; }
+        25%  { opacity: 0.55; }
+        75%  { opacity: 0.35; }
+        100% { transform: translateY(-140px) translateX(18px); opacity: 0; }
+      }
+      @keyframes rise2 {
+        0%   { transform: translateY(50px) translateX(0px); opacity: 0; }
+        30%  { opacity: 0.45; }
+        80%  { opacity: 0.25; }
+        100% { transform: translateY(-150px) translateX(-22px); opacity: 0; }
+      }
+      @keyframes rise3 {
+        0%   { transform: translateY(45px) translateX(0px); opacity: 0; }
+        20%  { opacity: 0.4; }
+        85%  { opacity: 0.2; }
+        100% { transform: translateY(-135px) translateX(12px); opacity: 0; }
       }
     </style>
   </defs>
 
-  <!-- Base Frame -->
-  <rect x="8" y="8" width="1184" height="164" rx="10" fill="url(#bgGrad)" stroke="#302326" stroke-width="1.5"/>
+  <!-- Base Obsidian Canvas -->
+  <rect x="8" y="8" width="1184" height="244" rx="12" fill="url(#dkBg)" stroke="#2A2024" stroke-width="1.2"/>
 
-  <g clip-path="url(#hudClip)">
-    <!-- Subtle Tactical Grid -->
-    <g>
-      <line x1="8" y1="45" x2="1192" y2="45" class="grid-line"/>
-      <line x1="8" y1="90" x2="1192" y2="90" class="grid-line"/>
-      <line x1="8" y1="135" x2="1192" y2="135" class="grid-line"/>
-      <line x1="300" y1="8" x2="300" y2="172" class="grid-line"/>
-      <line x1="600" y1="8" x2="600" y2="172" class="grid-line"/>
-      <line x1="900" y1="8" x2="900" y2="172" class="grid-line"/>
+  <g clip-path="url(#dkClip)">
+    <!-- Subtle Atmospheric Mist Layers -->
+    <ellipse cx="420" cy="185" rx="280" ry="70" fill="#2A1E24" opacity="0.42" filter="url(#mistBlur)" class="mist-l"/>
+    <ellipse cx="780" cy="175" rx="310" ry="75" fill="#1F191E" opacity="0.48" filter="url(#mistBlur)" class="mist-r"/>
+
+    <!-- Breathing Ambient Aura -->
+    <ellipse cx="600" cy="128" rx="310" ry="110" fill="url(#dkAura)" class="aura-breathe"/>
+
+    <!-- Razor-thin Horizon Hairlines -->
+    <line x1="70" y1="128" x2="365" y2="128" stroke="#302326" stroke-width="0.9"/>
+    <line x1="835" y1="128" x2="1130" y2="128" stroke="#302326" stroke-width="0.9"/>
+    <line x1="210" y1="128" x2="365" y2="128" stroke="#C77B7E" stroke-width="0.9" opacity="0.35"/>
+    <line x1="835" y1="128" x2="990" y2="128" stroke="#C77B7E" stroke-width="0.9" opacity="0.35"/>
+
+    <!-- The Dark Knight Emblem (Centerpiece) -->
+    <g transform="translate(600, 126) scale(1.12)" filter="url(#emblemShadow)">
+      <!-- Base Forged Titanium Body -->
+      <use href="#darkKnightLogo" fill="url(#dkMetal)" stroke="url(#dkEdge)" stroke-width="1.15"/>
+      <!-- Subtle Inner Facet Sheen -->
+      <g clip-path="url(#logoClip)">
+        <rect x="-220" y="-90" width="440" height="170" fill="url(#dkSheen)"/>
+      </g>
+      <!-- Continuous Razor Contour Trace -->
+      <use href="#darkKnightLogo" fill="none" stroke="#F0DDD2" stroke-width="1.35" stroke-opacity="0.72" class="edge-trace"/>
     </g>
 
-    <!-- Sweeping Vertical Scanner -->
-    <rect x="0" y="8" width="120" height="164" fill="url(#sweepGrad)" class="scanline"/>
+    <!-- Ultra-Subtle Drifting Embers -->
+    <circle cx="465" cy="180" r="1.2" fill="#E8C9B8" class="ember-1"/>
+    <circle cx="615" cy="195" r="1.0" fill="#C77B7E" class="ember-2"/>
+    <circle cx="725" cy="188" r="1.1" fill="#E8C9B8" class="ember-3"/>
+    <circle cx="535" cy="202" r="0.9" fill="#C77B7E" class="ember-2"/>
 
-    <!-- Left: Tactical Radar -->
-    <g>
-      <circle cx="155" cy="90" r="54" fill="none" stroke="#302326" stroke-width="1"/>
-      <circle cx="155" cy="90" r="36" fill="none" stroke="#302326" stroke-width="0.8" stroke-dasharray="3 3"/>
-      <circle cx="155" cy="90" r="18" fill="none" stroke="#7D3B45" stroke-width="0.8"/>
-      <line x1="95" y1="90" x2="215" y2="90" stroke="#302326" stroke-width="0.75"/>
-      <line x1="155" y1="30" x2="155" y2="150" stroke="#302326" stroke-width="0.75"/>
-      <path d="M155,90 L155,36 A54,54 0 0,1 201,63 Z" fill="#C77B7E" fill-opacity="0.18" class="radar-sweep"/>
-      <circle cx="176" cy="68" r="2.2" fill="#E8C9B8">
-        <animate attributeName="opacity" values="0.2;1;0.2" dur="2.2s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="132" cy="112" r="1.8" fill="#C77B7E">
-        <animate attributeName="opacity" values="0.1;0.85;0.1" dur="3.1s" repeatCount="indefinite"/>
-      </circle>
-    </g>
+    <!-- Minimal Corner Marks -->
+    <path d="M26,38 L26,26 L44,26" fill="none" stroke="#6E464B" stroke-width="1"/>
+    <path d="M1174,38 L1174,26 L1156,26" fill="none" stroke="#6E464B" stroke-width="1"/>
+    <path d="M26,222 L26,234 L44,234" fill="none" stroke="#6E464B" stroke-width="1"/>
+    <path d="M1174,222 L1174,234 L1156,234" fill="none" stroke="#6E464B" stroke-width="1"/>
 
-    <!-- Center: Minimal Geometric Bat Emblem & Sonar Rings -->
-    <circle cx="600" cy="90" r="46" fill="none" stroke="#C77B7E" stroke-width="1" class="pulse-ring"/>
-    <circle cx="600" cy="90" r="46" fill="none" stroke="#E8C9B8" stroke-width="0.8" class="pulse-ring-2"/>
-    <path class="bat-glow" fill="#E8C9B8" d="M600,68 L604,76 L611,72 L614,80 C628,74 644,72 658,76 C645,84 638,93 636,101 C626,95 616,96 609,103 L600,115 L591,103 C584,96 574,95 564,101 C562,93 555,84 542,76 C556,72 572,74 586,80 L589,72 L596,76 Z"/>
-
-    <!-- Right: RF / Telemetry Waveform -->
-    <path d="M870,90 L910,90 L922,64 L934,116 L948,48 L962,130 L976,72 L988,104 L1002,90 L1145,90"
-          fill="none" stroke="url(#waveGrad)" stroke-width="1.6" class="wave-anim"/>
-    <path d="M870,90 L1145,90" stroke="#7D3B45" stroke-width="0.6" stroke-dasharray="2 4"/>
-
-    <!-- Corner Brackets -->
-    <path d="M22,32 L22,22 L38,22" fill="none" stroke="#C77B7E" stroke-width="1.5"/>
-    <path d="M1178,32 L1178,22 L1162,22" fill="none" stroke="#C77B7E" stroke-width="1.5"/>
-    <path d="M22,148 L22,158 L38,158" fill="none" stroke="#C77B7E" stroke-width="1.5"/>
-    <path d="M1178,148 L1178,158 L1162,158" fill="none" stroke="#C77B7E" stroke-width="1.5"/>
-
-    <!-- Minimal HUD Labels -->
-    <text x="48" y="29" class="hud-text">BATCOMPUTER // TELEMETRY</text>
-    <text x="955" y="29" class="hud-sub">RF · FPGA · NAVIC-L5</text>
-    <text x="48" y="156" class="hud-sub">SECTOR: GOTHAM-01</text>
-    <text x="1030" y="156" class="hud-sub">STATUS: ONLINE</text>
+    <!-- Restrained Cinematic Typography -->
+    <text x="600" y="222" text-anchor="middle" class="dk-title">SILENCE · PRECISION · RESILIENCE</text>
+    <text x="52" y="34" class="dk-meta">WAYNETECH // R&amp;D</text>
+    <text x="1148" y="34" text-anchor="end" class="dk-meta">RF · FPGA · NAVIC-L5</text>
   </g>
 </svg>

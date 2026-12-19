@@ -1,55 +1,74 @@
-<svg viewBox="0 0 1200 130" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gotham Skyline Noir Footer">
+<svg viewBox="0 0 1200 150" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Dark Knight Gotham Skyline Closing">
   <defs>
-    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0B090B"/>
-      <stop offset="100%" stop-color="#171014"/>
+    <linearGradient id="gSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#070607"/>
+      <stop offset="65%" stop-color="#120D11"/>
+      <stop offset="100%" stop-color="#1A1216"/>
     </linearGradient>
-    <linearGradient id="beamGrad" x1="50%" y1="100%" x2="50%" y2="0%">
-      <stop offset="0%" stop-color="#E8C9B8" stop-opacity="0.22"/>
+    <linearGradient id="gBeam" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#E8C9B8" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#C77B7E" stop-opacity="0.08"/>
       <stop offset="100%" stop-color="#E8C9B8" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="footerClip">
-      <rect x="8" y="8" width="1184" height="114" rx="10"/>
+    <filter id="skyGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <clipPath id="skyClip">
+      <rect x="8" y="8" width="1184" height="134" rx="12"/>
     </clipPath>
     <style>
-      .rain { stroke: #C77B7E; stroke-width: 0.7; opacity: 0.22; animation: rainFall 1.8s linear infinite; }
-      .rain-slow { stroke: #E8C9B8; stroke-width: 0.5; opacity: 0.14; animation: rainFall 2.6s linear infinite; }
-      .signal-beam { transform-origin: 600px 122px; animation: beamSway 7s ease-in-out infinite; }
-      @keyframes rainFall {
-        0% { transform: translateY(-30px) translateX(6px); }
-        100% { transform: translateY(130px) translateX(-14px); }
+      .beam-group { transform-origin: 600px 142px; animation: slowSway 11s ease-in-out infinite; }
+      .rain-near { stroke: #E8C9B8; stroke-width: 0.6; opacity: 0.14; animation: rainD 2.4s linear infinite; }
+      .rain-far { stroke: #C77B7E; stroke-width: 0.45; opacity: 0.10; animation: rainD 3.6s linear infinite; }
+      @keyframes slowSway {
+        0%, 100% { transform: rotate(-6deg); }
+        50%      { transform: rotate(6deg); }
       }
-      @keyframes beamSway {
-        0%, 100% { transform: rotate(-10deg); }
-        50% { transform: rotate(10deg); }
+      @keyframes rainD {
+        0%   { transform: translateY(-35px) translateX(8px); }
+        100% { transform: translateY(155px) translateX(-14px); }
       }
     </style>
   </defs>
 
-  <rect x="8" y="8" width="1184" height="114" rx="10" fill="url(#skyGrad)" stroke="#302326" stroke-width="1.2"/>
+  <rect x="8" y="8" width="1184" height="134" rx="12" fill="url(#gSky)" stroke="#2A2024" stroke-width="1.2"/>
 
-  <g clip-path="url(#footerClip)">
-    <!-- Subtle Searchlight Beam -->
-    <polygon points="575,122 625,122 710,8 490,8" fill="url(#beamGrad)" class="signal-beam"/>
-
-    <!-- Minimalist Gothic Skyline Silhouette -->
-    <path fill="#070607" d="M8,122 L8,92 L38,92 L38,76 L58,76 L58,98 L88,98 L88,64 L112,64 L112,86 L150,86 L150,56 L176,56 L176,92 L220,92 L220,72 L248,72 L248,100 L295,100 L295,62 L320,62 L320,88 L380,88 L380,74 L415,74 L415,96 L480,96 L480,68 L510,68 L510,94 L690,94 L690,66 L720,66 L720,96 L785,96 L785,74 L820,74 L820,88 L880,88 L880,62 L905,62 L905,100 L952,100 L952,72 L980,72 L980,92 L1024,92 L1024,56 L1050,56 L1050,86 L1088,86 L1088,64 L1112,64 L1112,98 L1142,98 L1142,76 L1162,76 L1162,92 L1192,92 L1192,122 Z"/>
-
-    <!-- Atmospheric Noir Rain -->
-    <g class="rain">
-      <line x1="120" y1="0" x2="112" y2="24"/>
-      <line x1="280" y1="10" x2="272" y2="34"/>
-      <line x1="440" y1="-10" x2="432" y2="14"/>
-      <line x1="760" y1="5" x2="752" y2="29"/>
-      <line x1="920" y1="-5" x2="912" y2="19"/>
-      <line x1="1080" y1="8" x2="1072" y2="32"/>
+  <g clip-path="url(#skyClip)">
+    <!-- Soft Searchlight Cone + Projected Dark Knight Silhouette -->
+    <g class="beam-group">
+      <polygon points="582,142 618,142 745,8 455,8" fill="url(#gBeam)"/>
+      <ellipse cx="600" cy="48" rx="54" ry="22" fill="#E8C9B8" opacity="0.16" filter="url(#skyGlow)"/>
+      <g transform="translate(600, 48) scale(0.19)" opacity="0.62">
+        <path fill="#0A080A" d="
+          M 0,-52 L 5,-44 L 12,-76 L 24,-34 L 58,-34 L 88,-66 L 196,-66
+          C 172,-44 156,-18 150,4 C 138,-6 122,-8 108,2 C 94,-8 76,-6 62,10
+          C 42,6 22,18 12,42 L 0,66 L -12,42 C -22,18 -42,6 -62,10
+          C -76,-6 -94,-8 -108,2 C -122,-8 -138,-6 -150,4
+          C -156,-18 -172,-44 -196,-66 L -88,-66 L -58,-34 L -24,-34 L -12,-76 L -5,-44 Z"/>
+      </g>
     </g>
-    <g class="rain-slow">
-      <line x1="200" y1="-15" x2="194" y2="10"/>
-      <line x1="520" y1="0" x2="514" y2="25"/>
-      <line x1="680" y1="-8" x2="674" y2="17"/>
-      <line x1="840" y1="12" x2="834" y2="37"/>
-      <line x1="1000" y1="-12" x2="994" y2="13"/>
+
+    <!-- Distant Haze Skyline -->
+    <path fill="#110D10" d="M8,142 L8,104 L46,104 L46,84 L68,84 L68,108 L112,108 L112,74 L144,74 L144,100 L198,100 L198,66 L224,66 L224,96 L286,96 L286,78 L322,78 L322,110 L388,110 L388,68 L414,68 L414,98 L496,98 L496,82 L532,82 L532,108 L668,108 L668,82 L704,82 L704,98 L786,98 L786,68 L812,68 L812,110 L878,110 L878,78 L914,78 L914,96 L976,96 L976,66 L1002,66 L1002,100 L1056,100 L1056,74 L1088,74 L1088,108 L1132,108 L1132,84 L1154,84 L1154,104 L1192,104 L1192,142 Z"/>
+
+    <!-- Foreground Crisp Obsidian Skyline -->
+    <path fill="#060506" d="M8,142 L8,114 L34,114 L34,94 L54,94 L54,118 L92,118 L92,82 L116,82 L116,108 L164,108 L164,76 L186,76 L186,112 L242,112 L242,90 L268,90 L268,118 L334,118 L334,80 L358,80 L358,108 L430,108 L430,92 L456,92 L456,118 L528,118 L528,96 L552,96 L552,116 L648,116 L648,96 L672,96 L672,118 L744,118 L744,92 L770,92 L770,108 L842,108 L842,80 L866,80 L866,118 L932,118 L932,90 L958,90 L958,112 L1014,112 L1014,76 L1036,76 L1036,108 L1084,108 L1084,82 L1108,82 L1108,118 L1146,118 L1146,94 L1166,94 L1166,114 L1192,114 L1192,142 Z"/>
+
+    <!-- Ultra-Fine Atmospheric Rain -->
+    <g class="rain-near">
+      <line x1="110" y1="0" x2="103" y2="26"/>
+      <line x1="295" y1="12" x2="288" y2="38"/>
+      <line x1="480" y1="-8" x2="473" y2="18"/>
+      <line x1="720" y1="6" x2="713" y2="32"/>
+      <line x1="905" y1="-10" x2="898" y2="16"/>
+      <line x1="1090" y1="10" x2="1083" y2="36"/>
+    </g>
+    <g class="rain-far">
+      <line x1="195" y1="-15" x2="190" y2="10"/>
+      <line x1="390" y1="4" x2="385" y2="29"/>
+      <line x1="590" y1="-12" x2="585" y2="13"/>
+      <line x1="810" y1="10" x2="805" y2="35"/>
+      <line x1="1005" y1="-6" x2="1000" y2="19"/>
     </g>
   </g>
 </svg>
